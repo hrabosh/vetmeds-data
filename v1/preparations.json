@@ -8300,7 +8300,7 @@
             "registration_number": "EU/2/04/042",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2004-03-02T11:57:50+0000",
+            "registration_date": "2004-03-02T10:22:02+0000",
             "spc_id": "0910f7c7800f3b74",
             "spc_extension": "pdf",
             "spc_modified_date": "2022-01-19T12:34:42+0000"
@@ -8311,7 +8311,7 @@
             "registration_number": "EU/2/04/042",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2004-03-02T10:57:28+0000",
+            "registration_date": "2004-03-02T10:21:10+0000",
             "spc_id": "0910f7c7800f3b74",
             "spc_extension": "pdf",
             "spc_modified_date": "2022-01-19T12:34:42+0000"
@@ -8586,7 +8586,7 @@
             "registration_number": "EU/2/03/037",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2003-03-06T14:8:15+0000",
+            "registration_date": "2003-03-06T10:8:38+0000",
             "spc_id": "0910f7c7800f3c7b",
             "spc_extension": "pdf",
             "spc_modified_date": "2023-03-27T11:53:47+0000"
@@ -10236,7 +10236,7 @@
             "registration_number": "EU/2/11/129",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2011-08-05T12:49:46+0000",
+            "registration_date": "2011-08-05T9:8:00+0000",
             "spc_id": "0910f7c780142e8f",
             "spc_extension": "pdf",
             "spc_modified_date": "2023-07-14T7:35:46+0000"
@@ -12898,7 +12898,7 @@
             "registration_number": "96/042/15-C",
             "holder_id": "299",
             "holder_name": "VetViva Richter GmbH",
-            "registration_date": "2015-04-07T9:40:15+0000",
+            "registration_date": "2015-04-07T13:19:31+0000",
             "spc_id": "0910f7c7802fe3f7",
             "spc_extension": "docx",
             "spc_modified_date": "2025-06-24T9:1:01+0000"
@@ -15868,7 +15868,7 @@
             "registration_number": "EU/2/04/042",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2004-03-02T11:48:57+0000",
+            "registration_date": "2004-03-02T10:21:36+0000",
             "spc_id": "0910f7c7800f3b74",
             "spc_extension": "pdf",
             "spc_modified_date": "2022-01-19T12:34:42+0000"
@@ -20235,7 +20235,7 @@
             "registration_number": "96/034/22-C",
             "holder_id": "72",
             "holder_name": "Serumwerk Bernburg AG",
-            "registration_date": "2022-10-04T9:12:58+0000",
+            "registration_date": "2022-10-04T6:27:43+0000",
             "spc_id": "0910f7c78195a08b",
             "spc_extension": "docx",
             "spc_modified_date": "2023-02-09T14:3:59+0000"
@@ -23128,7 +23128,7 @@
             "registration_number": "96/042/25-C",
             "holder_id": "24",
             "holder_name": "CP-Pharma Handelsgesellschaft, mbH",
-            "registration_date": "2025-09-08T5:30:24+0000",
+            "registration_date": "2025-09-08T8:51:43+0000",
             "spc_id": "0910f7c781d33ffb",
             "spc_extension": "docx",
             "spc_modified_date": "2025-09-10T11:51:54+0000"
@@ -24443,6 +24443,17 @@
             "spc_modified_date": "2026-09-15T5:1:47+0000"
         },
         {
+            "preparation_id": "0910f7c7820247d5",
+            "name": "ORNI AE",
+            "registration_number": "97/053/26-C",
+            "holder_id": "14",
+            "holder_name": "Bioveta, a.s.",
+            "registration_date": "2026-11-26T13:12:14+0000",
+            "spc_id": "0910f7c7820247d4",
+            "spc_extension": "docx",
+            "spc_modified_date": "2026-11-30T12:41:01+0000"
+        },
+        {
             "preparation_id": "0910f7c782024ced",
             "name": "Vettie",
             "registration_number": "96/036/26-C",
@@ -24917,5 +24928,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "bbb4ffa9f9d5f3c9ece4dc96386684db377033f27f96733f17968e1aaf80c2c9"
+    "snapshot_id": "fbb987fc5f0b7c14b52aec070b99dd5ccf748b96dc56baff3cc84a2d531a84f7"
 }
