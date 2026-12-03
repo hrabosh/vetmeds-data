@@ -2195,7 +2195,7 @@
             "registration_number": "96/039/03-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2003-05-13T8:40:48+0000",
+            "registration_date": "2003-05-13T6:13:28+0000",
             "spc_id": "0910f7c780091e9b",
             "spc_extension": "docx",
             "spc_modified_date": "2025-09-29T5:2:37+0000"
@@ -2723,7 +2723,7 @@
             "registration_number": "96/093/01-C",
             "holder_id": "14",
             "holder_name": "Bioveta, a.s.",
-            "registration_date": "2001-12-27T12:26:26+0000",
+            "registration_date": "2001-12-27T7:10:33+0000",
             "spc_id": "0910f7c780093b02",
             "spc_extension": "docx",
             "spc_modified_date": "2026-06-30T7:38:49+0000"
@@ -4142,7 +4142,7 @@
             "registration_number": "97/224/94-C",
             "holder_id": "42",
             "holder_name": "Intervet International, B.V.",
-            "registration_date": "1994-02-25T10:15:18+0000",
+            "registration_date": "1994-02-25T7:22:01+0000",
             "spc_id": "0910f7c780097cc9",
             "spc_extension": "docx",
             "spc_modified_date": "2025-03-31T12:18:49+0000"
@@ -4241,7 +4241,7 @@
             "registration_number": "96/065/00-C",
             "holder_id": "61",
             "holder_name": "Norbrook Laboratories (Ireland) Limited",
-            "registration_date": "2000-11-20T9:43:45+0000",
+            "registration_date": "2000-11-20T7:20:57+0000",
             "spc_id": "0910f7c780098081",
             "spc_extension": "docx",
             "spc_modified_date": "2026-04-10T8:44:37+0000"
@@ -10962,7 +10962,7 @@
             "registration_number": "96/029/14-C",
             "holder_id": "61",
             "holder_name": "Norbrook Laboratories (Ireland) Limited",
-            "registration_date": "2014-04-02T9:23:27+0000",
+            "registration_date": "2014-04-02T6:11:35+0000",
             "spc_id": "0910f7c78018c8c8",
             "spc_extension": "doc",
             "spc_modified_date": "2026-05-28T7:17:29+0000"
@@ -13129,7 +13129,7 @@
             "registration_number": "96/089/16-C",
             "holder_id": "180",
             "holder_name": "Le Vet. Beheer, B.V.",
-            "registration_date": "2016-09-13T8:58:48+0000",
+            "registration_date": "2016-09-13T7:0:25+0000",
             "spc_id": "0910f7c780339d9b",
             "spc_extension": "docx",
             "spc_modified_date": "2026-08-10T8:59:03+0000"
@@ -13591,7 +13591,7 @@
             "registration_number": "96/062/16-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2016-07-28T8:52:14+0000",
+            "registration_date": "2016-07-28T8:14:06+0000",
             "spc_id": "0910f7c7803c5653",
             "spc_extension": "doc",
             "spc_modified_date": "2026-11-23T9:55:52+0000"
@@ -14405,7 +14405,7 @@
             "registration_number": "96/007/17-C",
             "holder_id": "180",
             "holder_name": "Le Vet. Beheer, B.V.",
-            "registration_date": "2017-01-23T10:25:33+0000",
+            "registration_date": "2017-01-23T7:12:26+0000",
             "spc_id": "0910f7c7804b7cee",
             "spc_extension": "doc",
             "spc_modified_date": "2026-05-29T10:59:22+0000"
@@ -15670,7 +15670,7 @@
             "registration_number": "97/023/18-C",
             "holder_id": "329",
             "holder_name": "IZO S.r.l. a socio unico",
-            "registration_date": "2018-04-18T14:31:58+0000",
+            "registration_date": "2018-04-18T6:19:32+0000",
             "spc_id": "0910f7c78128c201",
             "spc_extension": "docx",
             "spc_modified_date": "2026-02-26T8:47:23+0000"
@@ -20862,7 +20862,7 @@
             "registration_number": "96/064/23-C",
             "holder_id": "117",
             "holder_name": "Huvepharma NV",
-            "registration_date": "2023-12-06T15:14:38+0000",
+            "registration_date": "2023-12-06T7:24:00+0000",
             "spc_id": "0910f7c781a1f9ac",
             "spc_extension": "docx",
             "spc_modified_date": "2023-12-13T16:30:20+0000"
@@ -23887,7 +23887,7 @@
             "registration_number": "EU/2/26/364",
             "holder_id": "117",
             "holder_name": "Huvepharma NV",
-            "registration_date": "2026-04-27T9:14:48+0000",
+            "registration_date": "2026-04-27T12:16:20+0000",
             "spc_id": "0910f7c781e723c1",
             "spc_extension": "pdf",
             "spc_modified_date": "2026-05-22T7:33:11+0000"
@@ -23898,7 +23898,7 @@
             "registration_number": "EU/2/26/375",
             "holder_id": "117",
             "holder_name": "Huvepharma NV",
-            "registration_date": "2026-11-04T8:1:48+0000",
+            "registration_date": "2026-11-04T13:17:03+0000",
             "spc_id": "0910f7c781e723c6",
             "spc_extension": "pdf",
             "spc_modified_date": "2026-12-01T8:54:58+0000"
@@ -24320,6 +24320,17 @@
             "spc_id": "0910f7c781f8bd21",
             "spc_extension": "pdf",
             "spc_modified_date": "2026-09-11T9:57:45+0000"
+        },
+        {
+            "preparation_id": "0910f7c781fa4373",
+            "name": "Release",
+            "registration_number": "96/054/26-C",
+            "holder_id": "237",
+            "holder_name": "WDT-Wirtschaftsgenossenschaft deutscher Tierarzte eG",
+            "registration_date": "2026-11-26T4:2:20+0000",
+            "spc_id": "0910f7c781fa4372",
+            "spc_extension": "docx",
+            "spc_modified_date": "2026-12-02T14:14:47+0000"
         },
         {
             "preparation_id": "0910f7c781fca5f5",
@@ -24950,5 +24961,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "04e885bc18d2f0869f372ebd7a72e6b83f8c9cc75209ece7755ba3d5369290af"
+    "snapshot_id": "0beea1c3b5858c8769e7fbacf41b256b33e8a0d072c017cdb404f2a50d12004e"
 }

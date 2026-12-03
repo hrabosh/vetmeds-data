@@ -79,7 +79,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9906903",
-      "package_invalid_date": "2026-11-11T12:14:06+0000",
+      "package_invalid_date": "2026-11-11T9:12:54+0000",
       "package_size": "",
       "preparation_id": "0910f7c7803c5654"
     },
@@ -88,7 +88,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9906904",
-      "package_invalid_date": "2026-11-11T12:16:14+0000",
+      "package_invalid_date": "2026-11-11T9:12:43+0000",
       "package_size": "",
       "preparation_id": "0910f7c7803c5654"
     }
@@ -98,7 +98,7 @@
     "holder_name": "VIRBAC",
     "name": "Thyronorm",
     "preparation_id": "0910f7c7803c5654",
-    "registration_date": "2016-07-28T8:52:14+0000",
+    "registration_date": "2016-07-28T8:14:06+0000",
     "registration_number": "96/062/16-C",
     "spc_extension": "doc",
     "spc_id": "0910f7c7803c5653",
