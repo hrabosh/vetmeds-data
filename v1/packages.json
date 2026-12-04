@@ -628,7 +628,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T9:37:38+0000"
         },
         {
             "package_code": "9700070",
@@ -637,7 +637,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T9:37:58+0000"
         },
         {
             "package_code": "9700071",
@@ -646,7 +646,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T9:38:13+0000"
         },
         {
             "package_code": "9700072",
@@ -9778,6 +9778,177 @@
             "package_code": "9701088",
             "display_package_code": "9701088",
             "preparation_id": "0910f7c7803c5654",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701089",
+            "display_package_code": "9701089",
+            "preparation_id": "0910f7c781ba96f9",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701090",
+            "display_package_code": "9701090",
+            "preparation_id": "0910f7c781ba96f9",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701091",
+            "display_package_code": "9701091",
+            "preparation_id": "0910f7c781ba96f9",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701092",
+            "display_package_code": "9701092",
+            "preparation_id": "0910f7c781ba96f9",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701093",
+            "display_package_code": "9701093",
+            "preparation_id": "0910f7c781c3443e",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701094",
+            "display_package_code": "9701094",
+            "preparation_id": "0910f7c781c3443e",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701095",
+            "display_package_code": "9701095",
+            "preparation_id": "0910f7c781c3443e",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701096",
+            "display_package_code": "9701096",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701097",
+            "display_package_code": "9701097",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701098",
+            "display_package_code": "9701098",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701099",
+            "display_package_code": "9701099",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701100",
+            "display_package_code": "9701100",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701101",
+            "display_package_code": "9701101",
+            "preparation_id": "0910f7c78009f3c4",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701102",
+            "display_package_code": "9701102",
+            "preparation_id": "0910f7c78008ddfd",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701103",
+            "display_package_code": "9701103",
+            "preparation_id": "0910f7c78008ddfd",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701104",
+            "display_package_code": "9701104",
+            "preparation_id": "0910f7c78008ddfd",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701105",
+            "display_package_code": "9701105",
+            "preparation_id": "0910f7c78008ddfd",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701106",
+            "display_package_code": "9701106",
+            "preparation_id": "0910f7c78008ddfd",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701107",
+            "display_package_code": "9701107",
+            "preparation_id": "0910f7c78008ddfd",
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
@@ -85975,7 +86146,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T8:19:15+0000"
         },
         {
             "package_code": "9911293",
@@ -85984,7 +86155,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T8:19:31+0000"
         },
         {
             "package_code": "9911294",
@@ -85993,7 +86164,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T8:19:42+0000"
         },
         {
             "package_code": "9911295",
@@ -86002,7 +86173,7 @@
             "package_size": "",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-11-18T8:19:55+0000"
         },
         {
             "package_code": "9911296",
@@ -109735,7 +109906,7 @@
             "package_size": "1 x 50 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:42:46+0000"
         },
         {
             "package_code": "9938811",
@@ -109744,7 +109915,7 @@
             "package_size": "1 x 100 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:43:10+0000"
         },
         {
             "package_code": "9938812",
@@ -109753,7 +109924,7 @@
             "package_size": "1 x 250 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:44:16+0000"
         },
         {
             "package_code": "9938813",
@@ -109762,7 +109933,7 @@
             "package_size": "12 x 50 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:42:57+0000"
         },
         {
             "package_code": "9938814",
@@ -109771,7 +109942,7 @@
             "package_size": "12 x 100 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:43:22+0000"
         },
         {
             "package_code": "9938815",
@@ -109780,7 +109951,7 @@
             "package_size": "6 x 250 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:44:27+0000"
         },
         {
             "package_code": "9938818",
@@ -109861,7 +110032,7 @@
             "package_size": "1 x 50 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:3:58+0000"
         },
         {
             "package_code": "9938827",
@@ -109870,7 +110041,7 @@
             "package_size": "1 x 100 m",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:4:12+0000"
         },
         {
             "package_code": "9938828",
@@ -109879,7 +110050,7 @@
             "package_size": "1 x 250 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:4:27+0000"
         },
         {
             "package_code": "9938829",
@@ -109888,7 +110059,7 @@
             "package_size": "12 x 50 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:4:39+0000"
         },
         {
             "package_code": "9938830",
@@ -109897,7 +110068,7 @@
             "package_size": "12 x 100 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:4:52+0000"
         },
         {
             "package_code": "9938831",
@@ -109906,7 +110077,7 @@
             "package_size": "6 x 250 ml",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
-            "package_invalid_date": null
+            "package_invalid_date": "2026-12-01T8:5:04+0000"
         },
         {
             "package_code": "9938832",
@@ -114806,5 +114977,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0beea1c3b5858c8769e7fbacf41b256b33e8a0d072c017cdb404f2a50d12004e"
+    "snapshot_id": "9fa73671b8dc72412f11f67781ef18973d3595c20447e0f34f64ae440fbdecbc"
 }

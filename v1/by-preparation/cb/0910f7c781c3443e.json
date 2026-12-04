@@ -29,7 +29,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9700069",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-11-18T9:37:38+0000",
       "package_size": "",
       "preparation_id": "0910f7c781c3443e"
     },
@@ -38,7 +38,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9700070",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-11-18T9:37:58+0000",
       "package_size": "",
       "preparation_id": "0910f7c781c3443e"
     },
@@ -47,21 +47,48 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9700071",
+      "package_invalid_date": "2026-11-18T9:38:13+0000",
+      "package_size": "",
+      "preparation_id": "0910f7c781c3443e"
+    },
+    {
+      "display_package_code": "9701093",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701093",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c781c3443e"
+    },
+    {
+      "display_package_code": "9701094",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701094",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c781c3443e"
+    },
+    {
+      "display_package_code": "9701095",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701095",
       "package_invalid_date": null,
       "package_size": "",
       "preparation_id": "0910f7c781c3443e"
     }
   ],
   "preparation": {
-    "holder_id": "303",
-    "holder_name": "Adoh B.V.",
+    "holder_id": "339",
+    "holder_name": "PASTEUR FILIALA FILIPESTI S.A",
     "name": "Evoctin Plus",
     "preparation_id": "0910f7c781c3443e",
-    "registration_date": "2025-08-28T5:35:04+0000",
+    "registration_date": "2025-08-28T6:57:27+0000",
     "registration_number": "96/041/25-C",
-    "spc_extension": "docx",
+    "spc_extension": "doc",
     "spc_id": "0910f7c781c3443d",
-    "spc_modified_date": "2025-09-02T11:8:52+0000"
+    "spc_modified_date": "2026-12-03T7:55:58+0000"
   },
   "schema_version": 1
 }

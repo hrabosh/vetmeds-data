@@ -33,11 +33,65 @@
   },
   "packages": [
     {
+      "display_package_code": "9701102",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701102",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
+      "display_package_code": "9701103",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701103",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
+      "display_package_code": "9701104",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701104",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
+      "display_package_code": "9701105",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701105",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
+      "display_package_code": "9701106",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701106",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
+      "display_package_code": "9701107",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701107",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c78008ddfd"
+    },
+    {
       "display_package_code": "9938810",
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938810",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:42:46+0000",
       "package_size": "1 x 50 ml",
       "preparation_id": "0910f7c78008ddfd"
     },
@@ -46,7 +100,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938811",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:43:10+0000",
       "package_size": "1 x 100 ml",
       "preparation_id": "0910f7c78008ddfd"
     },
@@ -55,7 +109,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938812",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:44:16+0000",
       "package_size": "1 x 250 ml",
       "preparation_id": "0910f7c78008ddfd"
     },
@@ -64,7 +118,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938813",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:42:57+0000",
       "package_size": "12 x 50 ml",
       "preparation_id": "0910f7c78008ddfd"
     },
@@ -73,7 +127,7 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938814",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:43:22+0000",
       "package_size": "12 x 100 ml",
       "preparation_id": "0910f7c78008ddfd"
     },
@@ -82,21 +136,21 @@
       "issue_class_id": "2",
       "issue_class_name": "Na předpis",
       "package_code": "9938815",
-      "package_invalid_date": null,
+      "package_invalid_date": "2026-12-01T8:44:27+0000",
       "package_size": "6 x 250 ml",
       "preparation_id": "0910f7c78008ddfd"
     }
   ],
   "preparation": {
-    "holder_id": "2",
-    "holder_name": "Alfasan International B.V.",
+    "holder_id": "340",
+    "holder_name": "Kepro B.V.",
     "name": "ALFATRIM  Alfasan",
     "preparation_id": "0910f7c78008ddfd",
-    "registration_date": "2000-04-11T5:13:46+0000",
+    "registration_date": "2000-04-11T6:49:07+0000",
     "registration_number": "96/010/00–C",
     "spc_extension": "doc",
     "spc_id": "0910f7c78008ddf9",
-    "spc_modified_date": "2022-10-27T7:14:54+0000"
+    "spc_modified_date": "2026-12-03T7:28:39+0000"
   },
   "schema_version": 1
 }

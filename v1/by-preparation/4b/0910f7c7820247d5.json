@@ -1,4 +1,24 @@
 {
+  "classification": {
+    "atc": [
+      {
+        "id": "QI01AD02",
+        "name": "Avian encephalomyelitis virus vaccine"
+      }
+    ],
+    "species": [
+      {
+        "id": "145",
+        "name": "kur domácí"
+      }
+    ],
+    "substances": [
+      {
+        "id": "29585",
+        "name": "Avian encephalomyelitis virus, strain Calnek 1143, Live"
+      }
+    ]
+  },
   "packages": [
     {
       "display_package_code": "9701117",
@@ -24,7 +44,7 @@
     "holder_name": "Bioveta, a.s.",
     "name": "ORNI AE",
     "preparation_id": "0910f7c7820247d5",
-    "registration_date": "2026-11-26T13:12:14+0000",
+    "registration_date": "2026-11-26T9:16:24+0000",
     "registration_number": "97/053/26-C",
     "spc_extension": "docx",
     "spc_id": "0910f7c7820247d4",
