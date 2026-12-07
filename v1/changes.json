@@ -3,6 +3,27 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c7818a53f1",
+            "preparation_id_before": "0910f7c7818a53f1",
+            "preparation_id_after": "0910f7c7818a53f1",
+            "display_name": "Fencovis",
+            "observed_at": "2026-12-07T20:06:11Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2022-06-30T13:17:21+0000",
+                    "after": "2022-06-30T7:47:17+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2025-01-06T12:22:38+0000",
+                    "after": "2026-12-07T8:47:49+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c78008e7fa",
             "preparation_id_before": "0910f7c78008e7fa",
             "preparation_id_after": "0910f7c78008e7fa",
@@ -4075,5 +4096,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "09ac57d53ebb05b93989481f0bd2d91ac2d3e8563bb3e4cb91f6005d355f2203"
+    "snapshot_id": "ab35270269a765915a9d8dac7871bebfda3983c7c7ea4ee5db720483ae11474a"
 }

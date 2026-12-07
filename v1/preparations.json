@@ -19652,10 +19652,10 @@
             "registration_number": "97/015/22-C",
             "holder_id": "16",
             "holder_name": "Boehringer Ingelheim Vetmedica, GmbH",
-            "registration_date": "2022-06-30T13:17:21+0000",
+            "registration_date": "2022-06-30T7:47:17+0000",
             "spc_id": "0910f7c7818a53f0",
             "spc_extension": "docx",
-            "spc_modified_date": "2025-01-06T12:22:38+0000"
+            "spc_modified_date": "2026-12-07T8:47:49+0000"
         },
         {
             "preparation_id": "0910f7c7818b0eb9",
@@ -24961,5 +24961,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "09ac57d53ebb05b93989481f0bd2d91ac2d3e8563bb3e4cb91f6005d355f2203"
+    "snapshot_id": "ab35270269a765915a9d8dac7871bebfda3983c7c7ea4ee5db720483ae11474a"
 }
