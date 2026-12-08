@@ -3,6 +3,22 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c7800f3d82",
+            "preparation_id_before": "0910f7c7800f3d82",
+            "preparation_id_after": "0910f7c7800f3d82",
+            "display_name": "Vaxxitek HVT+IBD",
+            "observed_at": "2026-12-08T18:57:50Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2002-08-09T9:1:46+0000",
+                    "after": "2002-08-09T12:28:37+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c7818a53f1",
             "preparation_id_before": "0910f7c7818a53f1",
             "preparation_id_after": "0910f7c7818a53f1",
@@ -4096,5 +4112,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "ab35270269a765915a9d8dac7871bebfda3983c7c7ea4ee5db720483ae11474a"
+    "snapshot_id": "3057e6508e7471deba93c81dd141a6bae4dc2c5f3701a5e20f48c8ee5243af40"
 }
