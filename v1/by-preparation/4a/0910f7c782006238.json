@@ -1,0 +1,115 @@
+{
+  "classification": {
+    "atc": [
+      {
+        "id": "QI04AB02",
+        "name": "Pasteurella vaccine"
+      }
+    ],
+    "species": [
+      {
+        "id": "4",
+        "name": "ovce"
+      }
+    ],
+    "substances": [
+      {
+        "id": "2129",
+        "name": "Mannheimia haemolytica, serotype A2, strain Bogar 2, Inactivated"
+      },
+      {
+        "id": "2130",
+        "name": "Bibersteinia trehalosi, serotype T3, strain Kojál 2, Inactivated"
+      },
+      {
+        "id": "2131",
+        "name": "Bibersteinia trehalosi, serotype T4, strain Kojál 1, Inactivated"
+      },
+      {
+        "id": "2132",
+        "name": "Bibersteinia trehalosi, serotype T10, strain Manner 3, Inactivated"
+      },
+      {
+        "id": "2133",
+        "name": "Bibersteinia trehalosi, serotype T15, strain Manner 1, Inactivated"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "display_package_code": "9701110",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701110",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701111",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701111",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701112",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701112",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701113",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701113",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701114",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701114",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701115",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701115",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    },
+    {
+      "display_package_code": "9701116",
+      "issue_class_id": "2",
+      "issue_class_name": "Na předpis",
+      "package_code": "9701116",
+      "package_invalid_date": null,
+      "package_size": "",
+      "preparation_id": "0910f7c782006238"
+    }
+  ],
+  "preparation": {
+    "holder_id": "14",
+    "holder_name": "Bioveta, a.s.",
+    "name": "BioOvis Respi",
+    "preparation_id": "0910f7c782006238",
+    "registration_date": "2026-12-01T13:53:25+0000",
+    "registration_number": "97/055/26-C",
+    "spc_extension": "docx",
+    "spc_id": "0910f7c782006237",
+    "spc_modified_date": "2026-12-09T13:53:56+0000"
+  },
+  "schema_version": 1
+}

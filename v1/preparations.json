@@ -2657,7 +2657,7 @@
             "registration_number": "97/396/91-C",
             "holder_id": "14",
             "holder_name": "Bioveta, a.s.",
-            "registration_date": "1991-12-27T12:9:28+0000",
+            "registration_date": "1991-12-27T10:13:48+0000",
             "spc_id": "0910f7c780093737",
             "spc_extension": "docx",
             "spc_modified_date": "2026-03-20T12:9:43+0000"
@@ -16539,7 +16539,7 @@
             "registration_number": "97/018/19-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2019-03-04T9:37:40+0000",
+            "registration_date": "2019-03-04T7:37:55+0000",
             "spc_id": "0910f7c781472c1e",
             "spc_extension": "docx",
             "spc_modified_date": "2026-05-22T8:37:59+0000"
@@ -23898,7 +23898,7 @@
             "registration_number": "EU/2/26/375",
             "holder_id": "117",
             "holder_name": "Huvepharma NV",
-            "registration_date": "2026-11-04T13:17:03+0000",
+            "registration_date": "2026-11-04T10:21:52+0000",
             "spc_id": "0910f7c781e723c6",
             "spc_extension": "pdf",
             "spc_modified_date": "2026-12-01T8:54:58+0000"
@@ -24443,6 +24443,17 @@
             "spc_modified_date": "2026-03-06T9:21:56+0000"
         },
         {
+            "preparation_id": "0910f7c782006238",
+            "name": "BioOvis Respi",
+            "registration_number": "97/055/26-C",
+            "holder_id": "14",
+            "holder_name": "Bioveta, a.s.",
+            "registration_date": "2026-12-01T13:53:25+0000",
+            "spc_id": "0910f7c782006237",
+            "spc_extension": "docx",
+            "spc_modified_date": "2026-12-09T13:53:56+0000"
+        },
+        {
             "preparation_id": "0910f7c7820243ba",
             "name": "Cartrophen Vet",
             "registration_number": "96/048/26-C",
@@ -24943,7 +24954,7 @@
             "registration_number": "EU/2/26/376",
             "holder_id": "42",
             "holder_name": "Intervet International, B.V.",
-            "registration_date": "2026-11-16T13:41:40+0000",
+            "registration_date": "2026-11-16T10:58:43+0000",
             "spc_id": "0910f7c78214d41f",
             "spc_extension": "pdf",
             "spc_modified_date": "2026-11-27T7:48:47+0000"
@@ -24961,5 +24972,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "3057e6508e7471deba93c81dd141a6bae4dc2c5f3701a5e20f48c8ee5243af40"
+    "snapshot_id": "649638ba540a841671015da8aa45a0c02390cbe5cb4c68085a4d25a604b5fff5"
 }

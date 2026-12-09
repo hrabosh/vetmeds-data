@@ -3,6 +3,224 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c78009373a",
+            "preparation_id_before": "0910f7c78009373a",
+            "preparation_id_after": "0910f7c78009373a",
+            "display_name": "GAFERVIT",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1991-12-27T12:9:28+0000",
+                    "after": "1991-12-27T10:13:48+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781472c1f",
+            "preparation_id_before": "0910f7c781472c1f",
+            "preparation_id_after": "0910f7c781472c1f",
+            "display_name": "Salmoporc",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2019-03-04T9:37:40+0000",
+                    "after": "2019-03-04T7:37:55+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781e723c7",
+            "preparation_id_before": "0910f7c781e723c7",
+            "preparation_id_after": "0910f7c781e723c7",
+            "display_name": "AviGate S. Typhimurium",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2026-11-04T13:17:03+0000",
+                    "after": "2026-11-04T10:21:52+0000"
+                }
+            ]
+        },
+        {
+            "type": "added",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c782006238",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "BioOvis Respi",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "preparation_id": "0910f7c782006238",
+                "name": "BioOvis Respi",
+                "registration_number": "97/055/26-C",
+                "holder_id": "14",
+                "holder_name": "Bioveta, a.s.",
+                "registration_date": "2026-12-01T13:53:25+0000",
+                "spc_id": "0910f7c782006237",
+                "spc_extension": "docx",
+                "spc_modified_date": "2026-12-09T13:53:56+0000"
+            }
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78214d420",
+            "preparation_id_before": "0910f7c78214d420",
+            "preparation_id_after": "0910f7c78214d420",
+            "display_name": "Bovilis Lumpyvax",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2026-11-16T13:41:40+0000",
+                    "after": "2026-11-16T10:58:43+0000"
+                }
+            ]
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701110",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701110",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701110",
+                "display_package_code": "9701110",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701111",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701111",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701111",
+                "display_package_code": "9701111",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701112",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701112",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701112",
+                "display_package_code": "9701112",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701113",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701113",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701113",
+                "display_package_code": "9701113",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701114",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701114",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701114",
+                "display_package_code": "9701114",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701115",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701115",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701115",
+                "display_package_code": "9701115",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "added",
+            "entity_type": "package",
+            "entity_id": "9701116",
+            "preparation_id_before": null,
+            "preparation_id_after": "0910f7c782006238",
+            "display_name": "9701116",
+            "observed_at": "2026-12-09T21:34:46Z",
+            "changes": [],
+            "record": {
+                "package_code": "9701116",
+                "display_package_code": "9701116",
+                "preparation_id": "0910f7c782006238",
+                "package_size": "",
+                "issue_class_id": "2",
+                "issue_class_name": "Na předpis",
+                "package_invalid_date": null
+            }
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c7800f3d82",
             "preparation_id_before": "0910f7c7800f3d82",
             "preparation_id_after": "0910f7c7800f3d82",
@@ -4112,5 +4330,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "3057e6508e7471deba93c81dd141a6bae4dc2c5f3701a5e20f48c8ee5243af40"
+    "snapshot_id": "649638ba540a841671015da8aa45a0c02390cbe5cb4c68085a4d25a604b5fff5"
 }
