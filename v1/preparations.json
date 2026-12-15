@@ -2052,7 +2052,7 @@
             "registration_number": "96/002/05-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2005-01-17T8:1:19+0000",
+            "registration_date": "2005-01-17T15:0:35+0000",
             "spc_id": "0910f7c780091a03",
             "spc_extension": "doc",
             "spc_modified_date": "2024-03-26T12:4:04+0000"
@@ -3559,7 +3559,7 @@
             "registration_number": "96/949/94-C",
             "holder_id": "110",
             "holder_name": "Veyx-Pharma GmbH",
-            "registration_date": "1994-09-09T9:1:32+0000",
+            "registration_date": "1994-09-09T10:48:31+0000",
             "spc_id": "0910f7c78009636d",
             "spc_extension": "docx",
             "spc_modified_date": "2023-05-19T7:15:41+0000"
@@ -3658,7 +3658,7 @@
             "registration_number": "96/088/00-C",
             "holder_id": "78",
             "holder_name": "V.M.D. n.v.",
-            "registration_date": "2000-12-14T12:8:51+0000",
+            "registration_date": "2000-12-14T6:55:52+0000",
             "spc_id": "0910f7c780096e90",
             "spc_extension": "docx",
             "spc_modified_date": "2025-06-20T11:6:20+0000"
@@ -10962,7 +10962,7 @@
             "registration_number": "96/029/14-C",
             "holder_id": "61",
             "holder_name": "Norbrook Laboratories (Ireland) Limited",
-            "registration_date": "2014-04-02T6:11:35+0000",
+            "registration_date": "2014-04-02T13:5:15+0000",
             "spc_id": "0910f7c78018c8c8",
             "spc_extension": "doc",
             "spc_modified_date": "2026-05-28T7:17:29+0000"
@@ -22303,7 +22303,7 @@
             "registration_number": "96/066/24-C",
             "holder_id": "305",
             "holder_name": "Alfamed",
-            "registration_date": "2024-12-13T7:50:23+0000",
+            "registration_date": "2024-12-13T14:39:31+0000",
             "spc_id": "0910f7c781c2c767",
             "spc_extension": "doc",
             "spc_modified_date": "2024-12-20T11:39:34+0000"
@@ -22314,7 +22314,7 @@
             "registration_number": "96/067/24-C",
             "holder_id": "305",
             "holder_name": "Alfamed",
-            "registration_date": "2024-12-13T7:47:17+0000",
+            "registration_date": "2024-12-13T14:47:24+0000",
             "spc_id": "0910f7c781c2ccee",
             "spc_extension": "doc",
             "spc_modified_date": "2024-12-20T11:33:16+0000"
@@ -22325,7 +22325,7 @@
             "registration_number": "96/064/24-C",
             "holder_id": "305",
             "holder_name": "Alfamed",
-            "registration_date": "2024-12-13T7:58:12+0000",
+            "registration_date": "2024-12-13T14:49:03+0000",
             "spc_id": "0910f7c781c2ccef",
             "spc_extension": "doc",
             "spc_modified_date": "2024-12-20T11:44:10+0000"
@@ -22336,7 +22336,7 @@
             "registration_number": "96/065/24-C",
             "holder_id": "305",
             "holder_name": "Alfamed",
-            "registration_date": "2024-12-13T6:3:28+0000",
+            "registration_date": "2024-12-13T14:50:45+0000",
             "spc_id": "0910f7c781c2cd00",
             "spc_extension": "doc",
             "spc_modified_date": "2024-12-20T11:47:44+0000"
@@ -24972,5 +24972,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "47fa59b0f6f073746590cf79d66d571bea7167a7610478dd013253579ca5e377"
+    "snapshot_id": "b61e807573a168913c7fc7f201dce069dd278b43f935bb88fa06a8a58d49eba9"
 }

@@ -3,6 +3,134 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c780091a06",
+            "preparation_id_before": "0910f7c780091a06",
+            "preparation_id_after": "0910f7c780091a06",
+            "display_name": "Virbactan",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2005-01-17T8:1:19+0000",
+                    "after": "2005-01-17T15:0:35+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c780096373",
+            "preparation_id_before": "0910f7c780096373",
+            "preparation_id_after": "0910f7c780096373",
+            "display_name": "Masti Veyxym",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-09-09T9:1:32+0000",
+                    "after": "1994-09-09T10:48:31+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c780096e94",
+            "preparation_id_before": "0910f7c780096e94",
+            "preparation_id_after": "0910f7c780096e94",
+            "display_name": "Alvebuton",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2000-12-14T12:8:51+0000",
+                    "after": "2000-12-14T6:55:52+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78018c8d7",
+            "preparation_id_before": "0910f7c78018c8d7",
+            "preparation_id_after": "0910f7c78018c8d7",
+            "display_name": "Peptizole 37 % pasta pro koně",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2014-04-02T6:11:35+0000",
+                    "after": "2014-04-02T13:5:15+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781c2c768",
+            "preparation_id_before": "0910f7c781c2c768",
+            "preparation_id_after": "0910f7c781c2c768",
+            "display_name": "Milbemycin oxime Praziquantel Alfamed I",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-12-13T7:50:23+0000",
+                    "after": "2024-12-13T14:39:31+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781c2cd01",
+            "preparation_id_before": "0910f7c781c2cd01",
+            "preparation_id_after": "0910f7c781c2cd01",
+            "display_name": "Milbemycin oxime Praziquantel Alfamed I",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-12-13T7:47:17+0000",
+                    "after": "2024-12-13T14:47:24+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781c2cd02",
+            "preparation_id_before": "0910f7c781c2cd02",
+            "preparation_id_after": "0910f7c781c2cd02",
+            "display_name": "Milbemycin oxime Praziquantel Alfamed I",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-12-13T7:58:12+0000",
+                    "after": "2024-12-13T14:49:03+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781c2cd03",
+            "preparation_id_before": "0910f7c781c2cd03",
+            "preparation_id_after": "0910f7c781c2cd03",
+            "display_name": "Milbemycin oxime Praziquantel Alfamed I",
+            "observed_at": "2026-12-15T02:31:25Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-12-13T6:3:28+0000",
+                    "after": "2024-12-13T14:50:45+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c780095119",
             "preparation_id_before": "0910f7c780095119",
             "preparation_id_after": "0910f7c780095119",
@@ -4378,5 +4506,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "47fa59b0f6f073746590cf79d66d571bea7167a7610478dd013253579ca5e377"
+    "snapshot_id": "b61e807573a168913c7fc7f201dce069dd278b43f935bb88fa06a8a58d49eba9"
 }
