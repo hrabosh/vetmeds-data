@@ -3,6 +3,182 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c7800e2245",
+            "preparation_id_before": "0910f7c7800e2245",
+            "preparation_id_after": "0910f7c7800e2245",
+            "display_name": "Kesium",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-01-07T7:53:13+0000",
+                    "after": "2013-01-07T10:16:19+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800e2248",
+            "preparation_id_before": "0910f7c7800e2248",
+            "preparation_id_after": "0910f7c7800e2248",
+            "display_name": "Kesium",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-01-07T12:15:16+0000",
+                    "after": "2013-01-07T10:23:22+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800e224b",
+            "preparation_id_before": "0910f7c7800e224b",
+            "preparation_id_after": "0910f7c7800e224b",
+            "display_name": "Kesium",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-01-07T7:42:32+0000",
+                    "after": "2013-01-07T10:22:10+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800e224e",
+            "preparation_id_before": "0910f7c7800e224e",
+            "preparation_id_after": "0910f7c7800e224e",
+            "display_name": "Kesium",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-01-07T7:50:09+0000",
+                    "after": "2013-01-07T10:20:14+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c780189205",
+            "preparation_id_before": "0910f7c780189205",
+            "preparation_id_after": "0910f7c780189205",
+            "display_name": "Kesium",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2015-03-31T6:55:09+0000",
+                    "after": "2015-03-31T9:24:32+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7801d7da8",
+            "preparation_id_before": "0910f7c7801d7da8",
+            "preparation_id_after": "0910f7c7801d7da8",
+            "display_name": "Milpro pro malé psy a štěňata",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2014-07-11T7:36:43+0000",
+                    "after": "2014-07-11T7:25:36+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7801d7da9",
+            "preparation_id_before": "0910f7c7801d7da9",
+            "preparation_id_after": "0910f7c7801d7da9",
+            "display_name": "Milpro pro psy",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2014-07-11T7:23:08+0000",
+                    "after": "2014-07-11T7:38:44+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7801f2357",
+            "preparation_id_before": "0910f7c7801f2357",
+            "preparation_id_after": "0910f7c7801f2357",
+            "display_name": "Milpro pro malé kočky a koťata",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2014-07-23T11:54:56+0000",
+                    "after": "2014-07-23T7:19:46+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7801f2358",
+            "preparation_id_before": "0910f7c7801f2358",
+            "preparation_id_after": "0910f7c7801f2358",
+            "display_name": "Milpro pro kočky",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2014-07-18T11:56:50+0000",
+                    "after": "2014-07-18T7:34:14+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78087800c",
+            "preparation_id_before": "0910f7c78087800c",
+            "preparation_id_after": "0910f7c78087800c",
+            "display_name": "Doxybactin",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2017-11-13T13:34:54+0000",
+                    "after": "2017-11-13T9:36:59+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7815e2126",
+            "preparation_id_before": "0910f7c7815e2126",
+            "preparation_id_after": "0910f7c7815e2126",
+            "display_name": "Lismay",
+            "observed_at": "2026-12-16T17:30:27Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2020-02-06T14:32:28+0000",
+                    "after": "2020-02-06T9:57:40+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c78008ddfd",
             "preparation_id_before": "0910f7c78008ddfd",
             "preparation_id_after": "0910f7c78008ddfd",
@@ -4602,5 +4778,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "b73553a4d09775538bb10f92177a6eeec3ced6187372769154c111c9eb0e05da"
+    "snapshot_id": "279aa0e127948d439aa3b5da303be679ee4133ca803321742d4bc721f8207d39"
 }

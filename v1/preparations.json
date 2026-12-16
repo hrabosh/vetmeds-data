@@ -7398,7 +7398,7 @@
             "registration_number": "96/001/13-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2013-01-07T7:53:13+0000",
+            "registration_date": "2013-01-07T10:16:19+0000",
             "spc_id": "0910f7c7800e2235",
             "spc_extension": "docx",
             "spc_modified_date": "2024-09-09T9:54:20+0000"
@@ -7409,7 +7409,7 @@
             "registration_number": "96/002/13-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2013-01-07T12:15:16+0000",
+            "registration_date": "2013-01-07T10:23:22+0000",
             "spc_id": "0910f7c7800e223c",
             "spc_extension": "docx",
             "spc_modified_date": "2024-09-09T9:52:32+0000"
@@ -7420,7 +7420,7 @@
             "registration_number": "96/004/13-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2013-01-07T7:42:32+0000",
+            "registration_date": "2013-01-07T10:22:10+0000",
             "spc_id": "0910f7c7800e2242",
             "spc_extension": "docx",
             "spc_modified_date": "2024-09-09T9:55:54+0000"
@@ -7431,7 +7431,7 @@
             "registration_number": "96/003/13-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2013-01-07T7:50:09+0000",
+            "registration_date": "2013-01-07T10:20:14+0000",
             "spc_id": "0910f7c7800e223f",
             "spc_extension": "docx",
             "spc_modified_date": "2024-09-09T9:57:28+0000"
@@ -10940,7 +10940,7 @@
             "registration_number": "96/041/15-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2015-03-31T6:55:09+0000",
+            "registration_date": "2015-03-31T9:24:32+0000",
             "spc_id": "0910f7c780189200",
             "spc_extension": "docx",
             "spc_modified_date": "2024-09-09T9:50:45+0000"
@@ -11424,7 +11424,7 @@
             "registration_number": "96/045/14-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2014-07-11T7:36:43+0000",
+            "registration_date": "2014-07-11T7:25:36+0000",
             "spc_id": "0910f7c780348783",
             "spc_extension": "docx",
             "spc_modified_date": "2025-05-12T11:34:36+0000"
@@ -11435,7 +11435,7 @@
             "registration_number": "96/046/14-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2014-07-11T7:23:08+0000",
+            "registration_date": "2014-07-11T7:38:44+0000",
             "spc_id": "0910f7c7801d7da7",
             "spc_extension": "docx",
             "spc_modified_date": "2025-05-12T11:36:16+0000"
@@ -11512,7 +11512,7 @@
             "registration_number": "96/053/14-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2014-07-23T11:54:56+0000",
+            "registration_date": "2014-07-23T7:19:46+0000",
             "spc_id": "0910f7c78034885b",
             "spc_extension": "docx",
             "spc_modified_date": "2025-11-26T12:55:15+0000"
@@ -11523,7 +11523,7 @@
             "registration_number": "96/052/14-C",
             "holder_id": "112",
             "holder_name": "VIRBAC",
-            "registration_date": "2014-07-18T11:56:50+0000",
+            "registration_date": "2014-07-18T7:34:14+0000",
             "spc_id": "0910f7c7801f2356",
             "spc_extension": "docx",
             "spc_modified_date": "2025-11-26T12:57:10+0000"
@@ -15043,7 +15043,7 @@
             "registration_number": "96/047/17-C",
             "holder_id": "251",
             "holder_name": "Dechra Regulatory B.V.",
-            "registration_date": "2017-11-13T13:34:54+0000",
+            "registration_date": "2017-11-13T9:36:59+0000",
             "spc_id": "0910f7c780878005",
             "spc_extension": "docx",
             "spc_modified_date": "2026-02-20T9:45:43+0000"
@@ -18101,7 +18101,7 @@
             "registration_number": "96/016/20-C",
             "holder_id": "223",
             "holder_name": "Laboratorios Maymó, S.A.U.",
-            "registration_date": "2020-02-06T14:32:28+0000",
+            "registration_date": "2020-02-06T9:57:40+0000",
             "spc_id": "0910f7c7815e2125",
             "spc_extension": "docx",
             "spc_modified_date": "2026-04-27T12:2:40+0000"
@@ -24972,5 +24972,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "b73553a4d09775538bb10f92177a6eeec3ced6187372769154c111c9eb0e05da"
+    "snapshot_id": "279aa0e127948d439aa3b5da303be679ee4133ca803321742d4bc721f8207d39"
 }
