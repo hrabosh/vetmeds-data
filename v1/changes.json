@@ -3,6 +3,102 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c78008ddfd",
+            "preparation_id_before": "0910f7c78008ddfd",
+            "preparation_id_after": "0910f7c78008ddfd",
+            "display_name": "ALFATRIM  Alfasan",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2026-12-03T7:28:39+0000",
+                    "after": "2026-12-15T7:52:47+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009f3c4",
+            "preparation_id_before": "0910f7c78009f3c4",
+            "preparation_id_after": "0910f7c78009f3c4",
+            "display_name": "VITAMIN AD3E Alfasan",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2026-12-03T7:50:26+0000",
+                    "after": "2026-12-15T8:22:53+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78138da3f",
+            "preparation_id_before": "0910f7c78138da3f",
+            "preparation_id_after": "0910f7c78138da3f",
+            "display_name": "Catobevit",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2019-02-25T8:28:40+0000",
+                    "after": "2019-02-25T9:49:44+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78153cd02",
+            "preparation_id_before": "0910f7c78153cd02",
+            "preparation_id_after": "0910f7c78153cd02",
+            "display_name": "Ralcam",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2019-08-21T9:15:49+0000",
+                    "after": "2019-08-21T9:23:06+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781ba96f9",
+            "preparation_id_before": "0910f7c781ba96f9",
+            "preparation_id_after": "0910f7c781ba96f9",
+            "display_name": "Evoctin",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2026-12-03T7:53:17+0000",
+                    "after": "2026-12-15T8:32:02+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781c3443e",
+            "preparation_id_before": "0910f7c781c3443e",
+            "preparation_id_after": "0910f7c781c3443e",
+            "display_name": "Evoctin Plus",
+            "observed_at": "2026-12-16T02:34:46Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2026-12-03T7:55:58+0000",
+                    "after": "2026-12-15T8:27:43+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c780091a06",
             "preparation_id_before": "0910f7c780091a06",
             "preparation_id_after": "0910f7c780091a06",
@@ -4506,5 +4602,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "b61e807573a168913c7fc7f201dce069dd278b43f935bb88fa06a8a58d49eba9"
+    "snapshot_id": "b73553a4d09775538bb10f92177a6eeec3ced6187372769154c111c9eb0e05da"
 }

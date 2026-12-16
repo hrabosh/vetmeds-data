@@ -350,7 +350,7 @@
             "registration_date": "2000-04-11T6:49:07+0000",
             "spc_id": "0910f7c78008ddf9",
             "spc_extension": "doc",
-            "spc_modified_date": "2026-12-03T7:28:39+0000"
+            "spc_modified_date": "2026-12-15T7:52:47+0000"
         },
         {
             "preparation_id": "0910f7c78008de02",
@@ -6092,7 +6092,7 @@
             "registration_date": "2000-04-11T6:51:12+0000",
             "spc_id": "0910f7c78009f3c1",
             "spc_extension": "doc",
-            "spc_modified_date": "2026-12-03T7:50:26+0000"
+            "spc_modified_date": "2026-12-15T8:22:53+0000"
         },
         {
             "preparation_id": "0910f7c78009f3dc",
@@ -16033,7 +16033,7 @@
             "registration_number": "96/014/19-C",
             "holder_id": "46",
             "holder_name": "Krka d.d. Novo mesto",
-            "registration_date": "2019-02-25T8:28:40+0000",
+            "registration_date": "2019-02-25T9:49:44+0000",
             "spc_id": "0910f7c78138da3e",
             "spc_extension": "doc",
             "spc_modified_date": "2026-01-02T12:39:50+0000"
@@ -17408,7 +17408,7 @@
             "registration_number": "96/063/19-C",
             "holder_id": "46",
             "holder_name": "Krka d.d. Novo mesto",
-            "registration_date": "2019-08-21T9:15:49+0000",
+            "registration_date": "2019-08-21T9:23:06+0000",
             "spc_id": "0910f7c78153cd00",
             "spc_extension": "doc",
             "spc_modified_date": "2026-08-28T7:9:39+0000"
@@ -21976,7 +21976,7 @@
             "registration_date": "2024-12-03T7:54:40+0000",
             "spc_id": "0910f7c781ba96f8",
             "spc_extension": "doc",
-            "spc_modified_date": "2026-12-03T7:53:17+0000"
+            "spc_modified_date": "2026-12-15T8:32:02+0000"
         },
         {
             "preparation_id": "0910f7c781bb4e9a",
@@ -22350,7 +22350,7 @@
             "registration_date": "2025-08-28T6:57:27+0000",
             "spc_id": "0910f7c781c3443d",
             "spc_extension": "doc",
-            "spc_modified_date": "2026-12-03T7:55:58+0000"
+            "spc_modified_date": "2026-12-15T8:27:43+0000"
         },
         {
             "preparation_id": "0910f7c781c34ad6",
@@ -24972,5 +24972,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "b61e807573a168913c7fc7f201dce069dd278b43f935bb88fa06a8a58d49eba9"
+    "snapshot_id": "b73553a4d09775538bb10f92177a6eeec3ced6187372769154c111c9eb0e05da"
 }
