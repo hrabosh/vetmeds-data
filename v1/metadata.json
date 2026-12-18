@@ -1,12 +1,12 @@
 {
     "schema_version": 1,
-    "snapshot_id": "524dc3b5701b60c42691a9918ed51b10e83d2783f3e73a51c96e1f97c96c969a",
-    "observed_at": "2026-12-17T13:40:12Z",
+    "snapshot_id": "3fd31ee6e3cd0bfaa1a984a8377b252b018193a671b5a53196d0ae4cc8348025",
+    "observed_at": "2026-12-18T13:14:26Z",
     "history_started_at": "2026-11-19T10:15:12Z",
     "source_url": "https://www.uskvbl.cz/cs/databaze-a-seznamy/seznam-vlp/data-vlp-ke-stazeni",
     "counts": {
-        "preparations": 2270,
-        "packages": 12782,
-        "changes": 270
+        "preparations": 2271,
+        "packages": 12784,
+        "changes": 279
     }
 }

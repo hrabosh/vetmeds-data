@@ -10081,6 +10081,24 @@
             "package_invalid_date": null
         },
         {
+            "package_code": "9701122",
+            "display_package_code": "9701122",
+            "preparation_id": "0910f7c781fe85c8",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701123",
+            "display_package_code": "9701123",
+            "preparation_id": "0910f7c781fe85c8",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
             "package_code": "9900013",
             "display_package_code": "9900013",
             "preparation_id": "0910f7c78009dffa",
@@ -115040,5 +115058,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "524dc3b5701b60c42691a9918ed51b10e83d2783f3e73a51c96e1f97c96c969a"
+    "snapshot_id": "3fd31ee6e3cd0bfaa1a984a8377b252b018193a671b5a53196d0ae4cc8348025"
 }

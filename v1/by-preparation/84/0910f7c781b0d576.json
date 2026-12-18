@@ -10,6 +10,10 @@
       {
         "id": "145",
         "name": "kur domácí"
+      },
+      {
+        "id": "164",
+        "name": "krůty"
       }
     ],
     "substances": [
@@ -53,7 +57,7 @@
     "holder_name": "Ceva Sante Animale",
     "name": "Vectormune HVT-AIV",
     "preparation_id": "0910f7c781b0d576",
-    "registration_date": "2025-03-28T9:28:19+0000",
+    "registration_date": "2025-03-28T10:4:11+0000",
     "registration_number": "EU/2/25/335",
     "spc_extension": "pdf",
     "spc_id": "0910f7c781b0d0fb",
