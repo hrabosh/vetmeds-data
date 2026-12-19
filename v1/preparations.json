@@ -12208,7 +12208,7 @@
             "registration_date": "2014-09-04T9:17:52+0000",
             "spc_id": "0910f7c780268082",
             "spc_extension": "pdf",
-            "spc_modified_date": "2024-05-14T9:40:28+0000"
+            "spc_modified_date": "2026-12-18T11:37:17+0000"
         },
         {
             "preparation_id": "0910f7c7802683ba",
@@ -12348,7 +12348,7 @@
             "registration_number": "96/001/16-C",
             "holder_id": "322",
             "holder_name": "Ceva Sante Animale",
-            "registration_date": "2016-01-04T5:57:47+0000",
+            "registration_date": "2016-01-04T12:59:11+0000",
             "spc_id": "0910f7c78026faf7",
             "spc_extension": "docx",
             "spc_modified_date": "2025-02-28T10:45:19+0000"
@@ -13121,7 +13121,7 @@
             "registration_date": "2014-09-04T9:20:46+0000",
             "spc_id": "0910f7c780268082",
             "spc_extension": "pdf",
-            "spc_modified_date": "2024-05-14T9:40:28+0000"
+            "spc_modified_date": "2026-12-18T11:37:17+0000"
         },
         {
             "preparation_id": "0910f7c780339d9c",
@@ -18676,7 +18676,7 @@
             "registration_date": "2020-12-09T9:24:02+0000",
             "spc_id": "0910f7c7816799e7",
             "spc_extension": "pdf",
-            "spc_modified_date": "2021-04-15T11:43:52+0000"
+            "spc_modified_date": "2026-12-18T12:28:56+0000"
         },
         {
             "preparation_id": "0910f7c78167e317",
@@ -19963,7 +19963,7 @@
             "registration_date": "2021-08-16T13:46:37+0000",
             "spc_id": "0910f7c78169b63b",
             "spc_extension": "pdf",
-            "spc_modified_date": "2024-04-26T11:21:53+0000"
+            "spc_modified_date": "2026-12-18T11:44:32+0000"
         },
         {
             "preparation_id": "0910f7c78191f4f2",
@@ -24983,5 +24983,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "3fd31ee6e3cd0bfaa1a984a8377b252b018193a671b5a53196d0ae4cc8348025"
+    "snapshot_id": "0f7e3989a270dd93b2d971bf34fd9f111f7a381ca7163202d37212736efcf763"
 }

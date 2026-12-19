@@ -3,6 +3,86 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c780268083",
+            "preparation_id_before": "0910f7c780268083",
+            "preparation_id_after": "0910f7c780268083",
+            "display_name": "Nobilis IB Primo QX",
+            "observed_at": "2026-12-19T12:40:35Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2024-05-14T9:40:28+0000",
+                    "after": "2026-12-18T11:37:17+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78026faf8",
+            "preparation_id_before": "0910f7c78026faf8",
+            "preparation_id_after": "0910f7c78026faf8",
+            "display_name": "Amodip",
+            "observed_at": "2026-12-19T12:40:35Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2016-01-04T5:57:47+0000",
+                    "after": "2016-01-04T12:59:11+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78032edab",
+            "preparation_id_before": "0910f7c78032edab",
+            "preparation_id_after": "0910f7c78032edab",
+            "display_name": "Nobilis IB Primo QX",
+            "observed_at": "2026-12-19T12:40:35Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2024-05-14T9:40:28+0000",
+                    "after": "2026-12-18T11:37:17+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7816799e8",
+            "preparation_id_before": "0910f7c7816799e8",
+            "preparation_id_after": "0910f7c7816799e8",
+            "display_name": "Vectormune FP ILT",
+            "observed_at": "2026-12-19T12:40:35Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2021-04-15T11:43:52+0000",
+                    "after": "2026-12-18T12:28:56+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78191cfab",
+            "preparation_id_before": "0910f7c78191cfab",
+            "preparation_id_after": "0910f7c78191cfab",
+            "display_name": "Strangvac",
+            "observed_at": "2026-12-19T12:40:35Z",
+            "changes": [
+                {
+                    "field": "spc_modified_date",
+                    "before": "2024-04-26T11:21:53+0000",
+                    "after": "2026-12-18T11:44:32+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c780131057",
             "preparation_id_before": "0910f7c780131057",
             "preparation_id_after": "0910f7c780131057",
@@ -5011,5 +5091,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "3fd31ee6e3cd0bfaa1a984a8377b252b018193a671b5a53196d0ae4cc8348025"
+    "snapshot_id": "0f7e3989a270dd93b2d971bf34fd9f111f7a381ca7163202d37212736efcf763"
 }
