@@ -10099,6 +10099,33 @@
             "package_invalid_date": null
         },
         {
+            "package_code": "9701124",
+            "display_package_code": "9701124",
+            "preparation_id": "0910f7c781f798fe",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701125",
+            "display_package_code": "9701125",
+            "preparation_id": "0910f7c781f798ff",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
+            "package_code": "9701126",
+            "display_package_code": "9701126",
+            "preparation_id": "0910f7c781f798ff",
+            "package_size": "",
+            "issue_class_id": "2",
+            "issue_class_name": "Na předpis",
+            "package_invalid_date": null
+        },
+        {
             "package_code": "9900013",
             "display_package_code": "9900013",
             "preparation_id": "0910f7c78009dffa",
@@ -33733,24 +33760,6 @@
             "package_invalid_date": "2019-02-06T10:56:41+0000"
         },
         {
-            "package_code": "9904624",
-            "display_package_code": "9904624",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": "2019-12-11T12:14:53+0000"
-        },
-        {
-            "package_code": "9904625",
-            "display_package_code": "9904625",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": "2019-12-11T12:15:53+0000"
-        },
-        {
             "package_code": "9904630",
             "display_package_code": "9904630",
             "preparation_id": "0910f7c780364aed",
@@ -57185,24 +57194,6 @@
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
             "package_invalid_date": "2020-09-09T11:42:26+0000"
-        },
-        {
-            "package_code": "9907948",
-            "display_package_code": "9907948",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
-        },
-        {
-            "package_code": "9907949",
-            "display_package_code": "9907949",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
         },
         {
             "package_code": "9907953",
@@ -105166,15 +105157,6 @@
             "package_invalid_date": null
         },
         {
-            "package_code": "9937747",
-            "display_package_code": "9937747",
-            "preparation_id": "0910f7c780093244",
-            "package_size": "1x100 g (zrušeno)",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
-        },
-        {
             "package_code": "9937748",
             "display_package_code": "9937748",
             "preparation_id": "0910f7c78008e77a",
@@ -105319,15 +105301,6 @@
             "package_invalid_date": null
         },
         {
-            "package_code": "9937774",
-            "display_package_code": "9937774",
-            "preparation_id": "0910f7c780093244",
-            "package_size": "1 x 1 kg",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
-        },
-        {
             "package_code": "9937775",
             "display_package_code": "9937775",
             "preparation_id": "0910f7c78008f84d",
@@ -105343,15 +105316,6 @@
             "package_size": "1 x 48 tbl.",
             "issue_class_id": "1",
             "issue_class_name": "Volně prodejný",
-            "package_invalid_date": null
-        },
-        {
-            "package_code": "9937783",
-            "display_package_code": "9937783",
-            "preparation_id": "0910f7c780093244",
-            "package_size": "1x100 g (zrušeno)",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
             "package_invalid_date": null
         },
         {
@@ -105647,15 +105611,6 @@
             "display_package_code": "9937865",
             "preparation_id": "0910f7c78008e308",
             "package_size": "1000 dávek",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
-        },
-        {
-            "package_code": "9937866",
-            "display_package_code": "9937866",
-            "preparation_id": "0910f7c780093244",
-            "package_size": "1 x 10 kg",
             "issue_class_id": "2",
             "issue_class_name": "Na předpis",
             "package_invalid_date": null
@@ -111034,15 +110989,6 @@
             "package_invalid_date": "2024-07-18T11:51:18+0000"
         },
         {
-            "package_code": "9939057",
-            "display_package_code": "9939057",
-            "preparation_id": "0910f7c780093244",
-            "package_size": "1 x 1 kg",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": null
-        },
-        {
             "package_code": "9939059",
             "display_package_code": "9939059",
             "preparation_id": "0910f7c7800d5f32",
@@ -113140,33 +113086,6 @@
             "package_invalid_date": null
         },
         {
-            "package_code": "9939831",
-            "display_package_code": "9939831",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "1 x 1 l",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": "2015-12-15T11:32:21+0000"
-        },
-        {
-            "package_code": "9939832",
-            "display_package_code": "9939832",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "1 x 5 l",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": "2015-12-15T11:32:34+0000"
-        },
-        {
-            "package_code": "9939833",
-            "display_package_code": "9939833",
-            "preparation_id": "0910f7c78008e251",
-            "package_size": "1 x 10 l (vypuštění balení)",
-            "issue_class_id": "2",
-            "issue_class_name": "Na předpis",
-            "package_invalid_date": "2011-05-18T8:10:30+0000"
-        },
-        {
             "package_code": "9939837",
             "display_package_code": "9939837",
             "preparation_id": "0910f7c7800915f1",
@@ -115058,5 +114977,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0f7e3989a270dd93b2d971bf34fd9f111f7a381ca7163202d37212736efcf763"
+    "snapshot_id": "37f4e425ccbcef65e3651f191333e07ac3f039f7445cd6ae64f12d32dfd73fbb"
 }

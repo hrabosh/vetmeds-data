@@ -628,17 +628,6 @@
             "spc_modified_date": "2025-01-09T12:59:39+0000"
         },
         {
-            "preparation_id": "0910f7c78008e251",
-            "name": "AMPROL",
-            "registration_number": "96/014/04-C",
-            "holder_id": "27",
-            "holder_name": "Dopharma Research, B.V.",
-            "registration_date": "2004-02-11T12:18:20+0000",
-            "spc_id": "0910f7c78008e24e",
-            "spc_extension": "doc",
-            "spc_modified_date": "2022-10-26T6:1:50+0000"
-        },
-        {
             "preparation_id": "0910f7c78008e25e",
             "name": "BIOVETA AMOXICILIN",
             "registration_number": "96/095/03-C",
@@ -2441,17 +2430,6 @@
             "spc_id": "0910f7c78009322a",
             "spc_extension": "docx",
             "spc_modified_date": "2026-03-17T8:32:04+0000"
-        },
-        {
-            "preparation_id": "0910f7c780093244",
-            "name": "FLORON",
-            "registration_number": "98/082/02-C",
-            "holder_id": "46",
-            "holder_name": "Krka d.d. Novo mesto",
-            "registration_date": "2003-01-03T11:30:46+0000",
-            "spc_id": "0910f7c780093241",
-            "spc_extension": "doc",
-            "spc_modified_date": "2022-10-26T7:18:45+0000"
         },
         {
             "preparation_id": "0910f7c78009329e",
@@ -24278,6 +24256,28 @@
             "spc_modified_date": "2026-11-27T7:12:37+0000"
         },
         {
+            "preparation_id": "0910f7c781f798fe",
+            "name": "Stemyca",
+            "registration_number": "EU/2/26/374",
+            "holder_id": "272",
+            "holder_name": "EquiCord S.L.",
+            "registration_date": null,
+            "spc_id": "0910f7c781f798fb",
+            "spc_extension": "pdf",
+            "spc_modified_date": "2026-12-21T8:12:00+0000"
+        },
+        {
+            "preparation_id": "0910f7c781f798ff",
+            "name": "Stemyca",
+            "registration_number": "EU/2/26/374",
+            "holder_id": "272",
+            "holder_name": "EquiCord S.L.",
+            "registration_date": null,
+            "spc_id": "0910f7c781f798fb",
+            "spc_extension": "pdf",
+            "spc_modified_date": "2026-12-21T8:12:00+0000"
+        },
+        {
             "preparation_id": "0910f7c781f7a392",
             "name": "Labiprofen",
             "registration_number": "96/061/25-C",
@@ -24983,5 +24983,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0f7e3989a270dd93b2d971bf34fd9f111f7a381ca7163202d37212736efcf763"
+    "snapshot_id": "37f4e425ccbcef65e3651f191333e07ac3f039f7445cd6ae64f12d32dfd73fbb"
 }
