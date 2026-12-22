@@ -1,6 +1,406 @@
 {
     "events": [
         {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78008f8a5",
+            "preparation_id_before": "0910f7c78008f8a5",
+            "preparation_id_after": "0910f7c78008f8a5",
+            "display_name": "Depedin Veyx",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-09-09T10:46:52+0000",
+                    "after": "1994-09-09T12:50:53+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T6:56:37+0000",
+                    "after": "2026-12-21T13:53:03+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c780090321",
+            "preparation_id_before": "0910f7c780090321",
+            "preparation_id_after": "0910f7c780090321",
+            "display_name": "CATOSAL",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-09-09T9:8:17+0000",
+                    "after": "1994-09-09T7:31:59+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2024-09-13T10:25:26+0000",
+                    "after": "2026-12-22T8:32:19+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009462e",
+            "preparation_id_before": "0910f7c78009462e",
+            "preparation_id_after": "0910f7c78009462e",
+            "display_name": "Chemisole",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2001-12-21T11:29:00+0000",
+                    "after": "2001-12-21T9:22:34+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "docx",
+                    "after": "doc"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2025-04-15T10:29:22+0000",
+                    "after": "2026-12-22T9:25:31+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c780096373",
+            "preparation_id_before": "0910f7c780096373",
+            "preparation_id_after": "0910f7c780096373",
+            "display_name": "Masti Veyxym",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-09-09T10:48:31+0000",
+                    "after": "1994-09-09T12:45:39+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2023-05-19T7:15:41+0000",
+                    "after": "2026-12-21T13:45:56+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800973fb",
+            "preparation_id_before": "0910f7c7800973fb",
+            "preparation_id_after": "0910f7c7800973fb",
+            "display_name": "Nekro Veyxym",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2004-04-29T15:56:58+0000",
+                    "after": "2004-04-29T12:47:54+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T8:4:02+0000",
+                    "after": "2026-12-21T13:48:12+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009a4db",
+            "preparation_id_before": "0910f7c78009a4db",
+            "preparation_id_after": "0910f7c78009a4db",
+            "display_name": "REUFLOGIN",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1997-09-19T8:4:23+0000",
+                    "after": "1997-09-19T8:30:47+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T8:46:37+0000",
+                    "after": "2026-12-22T9:31:03+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009cd9a",
+            "preparation_id_before": "0910f7c78009cd9a",
+            "preparation_id_after": "0910f7c78009cd9a",
+            "display_name": "OXTRA LA 200 mg-ml",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-02-02T19:40:27+0000",
+                    "after": "1994-02-02T9:27:40+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T8:23:20+0000",
+                    "after": "2026-12-22T9:28:50+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009d2c2",
+            "preparation_id_before": "0910f7c78009d2c2",
+            "preparation_id_after": "0910f7c78009d2c2",
+            "display_name": "Trimetox",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2001-08-23T7:48:11+0000",
+                    "after": "2001-08-23T12:39:46+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T9:17:24+0000",
+                    "after": "2026-12-21T13:40:03+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c78009f38e",
+            "preparation_id_before": "0910f7c78009f38e",
+            "preparation_id_after": "0910f7c78009f38e",
+            "display_name": "VEYXYL LA",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2000-12-29T13:9:23+0000",
+                    "after": "2000-12-29T13:43:05+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-26T9:30:46+0000",
+                    "after": "2026-12-21T13:43:37+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800bbbe8",
+            "preparation_id_before": "0910f7c7800bbbe8",
+            "preparation_id_after": "0910f7c7800bbbe8",
+            "display_name": "Dectomax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-05-21T7:51:01+0000",
+                    "after": "2013-05-21T9:1:13+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800f3bef",
+            "preparation_id_before": "0910f7c7800f3bef",
+            "preparation_id_after": "0910f7c7800f3bef",
+            "display_name": "Prac-tic",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2006-12-18T14:45:30+0000",
+                    "after": "2006-12-18T9:23:43+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800f3bf3",
+            "preparation_id_before": "0910f7c7800f3bf3",
+            "preparation_id_after": "0910f7c7800f3bf3",
+            "display_name": "Prac-tic",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2006-12-18T14:42:39+0000",
+                    "after": "2006-12-18T9:22:12+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800f3bf6",
+            "preparation_id_before": "0910f7c7800f3bf6",
+            "preparation_id_after": "0910f7c7800f3bf6",
+            "display_name": "Prac-tic",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2006-12-18T14:44:16+0000",
+                    "after": "2006-12-18T9:22:48+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7800f3bfb",
+            "preparation_id_before": "0910f7c7800f3bfb",
+            "preparation_id_after": "0910f7c7800f3bfb",
+            "display_name": "Prac-tic",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2006-12-18T14:46:39+0000",
+                    "after": "2006-12-18T9:24:13+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7803567ed",
+            "preparation_id_before": "0910f7c7803567ed",
+            "preparation_id_after": "0910f7c7803567ed",
+            "display_name": "Imrestor",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2015-12-09T12:6:40+0000",
+                    "after": "2015-12-09T9:17:08+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781cae4ab",
+            "preparation_id_before": "0910f7c781cae4ab",
+            "preparation_id_after": "0910f7c781cae4ab",
+            "display_name": "Lotimax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-04-25T7:34:56+0000",
+                    "after": "2024-04-25T8:20:14+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781cae4ac",
+            "preparation_id_before": "0910f7c781cae4ac",
+            "preparation_id_after": "0910f7c781cae4ac",
+            "display_name": "Lotimax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-04-25T7:32:46+0000",
+                    "after": "2024-04-25T8:18:42+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781cae4ad",
+            "preparation_id_before": "0910f7c781cae4ad",
+            "preparation_id_after": "0910f7c781cae4ad",
+            "display_name": "Lotimax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-04-25T7:33:36+0000",
+                    "after": "2024-04-25T8:19:12+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781cae870",
+            "preparation_id_before": "0910f7c781cae870",
+            "preparation_id_after": "0910f7c781cae870",
+            "display_name": "Lotimax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-04-25T7:34:16+0000",
+                    "after": "2024-04-25T8:19:45+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781cae873",
+            "preparation_id_before": "0910f7c781cae873",
+            "preparation_id_after": "0910f7c781cae873",
+            "display_name": "Lotimax",
+            "observed_at": "2026-12-22T14:30:20Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2024-04-25T7:36:49+0000",
+                    "after": "2024-04-25T8:20:48+0000"
+                }
+            ]
+        },
+        {
             "type": "missing_from_export",
             "entity_type": "preparation",
             "entity_id": "0910f7c78008e251",
@@ -5460,5 +5860,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "37f4e425ccbcef65e3651f191333e07ac3f039f7445cd6ae64f12d32dfd73fbb"
+    "snapshot_id": "0b90e0de90a7dae0c2ee2e78746c8a46c3e8fc3e0809d9c96a85e417fdc3e8e8"
 }
