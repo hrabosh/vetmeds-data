@@ -10313,7 +10313,7 @@
             "registration_number": "96/012/13-C",
             "holder_id": "226",
             "holder_name": "Zoetis Česká republika s.r.o.",
-            "registration_date": "2013-05-02T8:14:16+0000",
+            "registration_date": "2013-05-02T12:18:32+0000",
             "spc_id": "0910f7c78015b99f",
             "spc_extension": "docx",
             "spc_modified_date": "2025-08-01T6:10:52+0000"
@@ -24983,5 +24983,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0b90e0de90a7dae0c2ee2e78746c8a46c3e8fc3e0809d9c96a85e417fdc3e8e8"
+    "snapshot_id": "0e692233b40618ad0d48921a802499c0209c2921b7306fb76d63702c46fc22e2"
 }

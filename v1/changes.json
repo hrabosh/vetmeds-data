@@ -3,6 +3,22 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c78015b9a4",
+            "preparation_id_before": "0910f7c78015b9a4",
+            "preparation_id_after": "0910f7c78015b9a4",
+            "display_name": "Torbugesic Vet",
+            "observed_at": "2026-12-23T14:13:34Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2013-05-02T8:14:16+0000",
+                    "after": "2013-05-02T12:18:32+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c78008f8a5",
             "preparation_id_before": "0910f7c78008f8a5",
             "preparation_id_after": "0910f7c78008f8a5",
@@ -5860,5 +5876,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0b90e0de90a7dae0c2ee2e78746c8a46c3e8fc3e0809d9c96a85e417fdc3e8e8"
+    "snapshot_id": "0e692233b40618ad0d48921a802499c0209c2921b7306fb76d63702c46fc22e2"
 }
