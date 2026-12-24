@@ -1601,7 +1601,7 @@
             "registration_number": "96/985/94-C",
             "holder_id": "306",
             "holder_name": "Elanco Animal Health GmbH",
-            "registration_date": "1994-09-09T7:31:59+0000",
+            "registration_date": "1994-09-09T10:39:34+0000",
             "spc_id": "0910f7c78009031e",
             "spc_extension": "docx",
             "spc_modified_date": "2026-12-22T8:32:19+0000"
@@ -13646,10 +13646,10 @@
             "registration_number": "96/050/16-C",
             "holder_id": "193",
             "holder_name": "Bela-Pharm GmbH",
-            "registration_date": "2016-06-24T9:58:36+0000",
+            "registration_date": "2016-06-24T10:14:58+0000",
             "spc_id": "0910f7c7803e2df6",
             "spc_extension": "doc",
-            "spc_modified_date": "2022-10-25T8:25:37+0000"
+            "spc_modified_date": "2026-12-23T11:15:14+0000"
         },
         {
             "preparation_id": "0910f7c7803e2df9",
@@ -14702,10 +14702,10 @@
             "registration_number": "96/020/17-C",
             "holder_id": "180",
             "holder_name": "Le Vet. Beheer, B.V.",
-            "registration_date": "2017-04-20T11:59:16+0000",
+            "registration_date": "2017-04-20T10:21:17+0000",
             "spc_id": "0910f7c7806e3edd",
-            "spc_extension": "doc",
-            "spc_modified_date": "2022-10-25T12:28:50+0000"
+            "spc_extension": "docx",
+            "spc_modified_date": "2026-12-23T11:21:35+0000"
         },
         {
             "preparation_id": "0910f7c7806e9929",
@@ -16363,10 +16363,10 @@
             "registration_number": "96/041/18-C",
             "holder_id": "240",
             "holder_name": "Interchemie Werken De Adelaar Eesti AS",
-            "registration_date": "2018-07-16T12:18:10+0000",
+            "registration_date": "2018-07-16T10:45:14+0000",
             "spc_id": "0910f7c781459058",
             "spc_extension": "doc",
-            "spc_modified_date": "2024-03-26T10:26:45+0000"
+            "spc_modified_date": "2026-12-23T11:45:39+0000"
         },
         {
             "preparation_id": "0910f7c78145b9cd",
@@ -20895,10 +20895,10 @@
             "registration_number": "96/042/23-C",
             "holder_id": "263",
             "holder_name": "Kela N.V.",
-            "registration_date": "2023-08-30T5:48:46+0000",
+            "registration_date": "2023-08-30T10:10:16+0000",
             "spc_id": "0910f7c781a3895a",
             "spc_extension": "docx",
-            "spc_modified_date": "2023-09-06T13:6:58+0000"
+            "spc_modified_date": "2026-12-23T11:10:37+0000"
         },
         {
             "preparation_id": "0910f7c781a3a881",
@@ -24983,5 +24983,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0e692233b40618ad0d48921a802499c0209c2921b7306fb76d63702c46fc22e2"
+    "snapshot_id": "3e7b737474556b5002d7c5180474baa865e931d8f24463a4ff168b54e52a8ff9"
 }

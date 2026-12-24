@@ -3,6 +3,111 @@
         {
             "type": "updated",
             "entity_type": "preparation",
+            "entity_id": "0910f7c780090321",
+            "preparation_id_before": "0910f7c780090321",
+            "preparation_id_after": "0910f7c780090321",
+            "display_name": "CATOSAL",
+            "observed_at": "2026-12-24T14:16:13Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "1994-09-09T7:31:59+0000",
+                    "after": "1994-09-09T10:39:34+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7803e2df7",
+            "preparation_id_before": "0910f7c7803e2df7",
+            "preparation_id_after": "0910f7c7803e2df7",
+            "display_name": "Calcibel",
+            "observed_at": "2026-12-24T14:16:13Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2016-06-24T9:58:36+0000",
+                    "after": "2016-06-24T10:14:58+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-25T8:25:37+0000",
+                    "after": "2026-12-23T11:15:14+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c7806e3ede",
+            "preparation_id_before": "0910f7c7806e3ede",
+            "preparation_id_after": "0910f7c7806e3ede",
+            "display_name": "Solvidine",
+            "observed_at": "2026-12-24T14:16:13Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2017-04-20T11:59:16+0000",
+                    "after": "2017-04-20T10:21:17+0000"
+                },
+                {
+                    "field": "spc_extension",
+                    "before": "doc",
+                    "after": "docx"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2022-10-25T12:28:50+0000",
+                    "after": "2026-12-23T11:21:35+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781459059",
+            "preparation_id_before": "0910f7c781459059",
+            "preparation_id_after": "0910f7c781459059",
+            "display_name": "Ketoject",
+            "observed_at": "2026-12-24T14:16:13Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2018-07-16T12:18:10+0000",
+                    "after": "2018-07-16T10:45:14+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2024-03-26T10:26:45+0000",
+                    "after": "2026-12-23T11:45:39+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
+            "entity_id": "0910f7c781a3895b",
+            "preparation_id_before": "0910f7c781a3895b",
+            "preparation_id_after": "0910f7c781a3895b",
+            "display_name": "Kelamoxil LA",
+            "observed_at": "2026-12-24T14:16:13Z",
+            "changes": [
+                {
+                    "field": "registration_date",
+                    "before": "2023-08-30T5:48:46+0000",
+                    "after": "2023-08-30T10:10:16+0000"
+                },
+                {
+                    "field": "spc_modified_date",
+                    "before": "2023-09-06T13:6:58+0000",
+                    "after": "2026-12-23T11:10:37+0000"
+                }
+            ]
+        },
+        {
+            "type": "updated",
+            "entity_type": "preparation",
             "entity_id": "0910f7c78015b9a4",
             "preparation_id_before": "0910f7c78015b9a4",
             "preparation_id_after": "0910f7c78015b9a4",
@@ -5876,5 +5981,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "0e692233b40618ad0d48921a802499c0209c2921b7306fb76d63702c46fc22e2"
+    "snapshot_id": "3e7b737474556b5002d7c5180474baa865e931d8f24463a4ff168b54e52a8ff9"
 }
