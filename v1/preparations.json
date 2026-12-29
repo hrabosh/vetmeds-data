@@ -17936,7 +17936,7 @@
             "registration_number": "96/007/20-C",
             "holder_id": "240",
             "holder_name": "Interchemie Werken De Adelaar Eesti AS",
-            "registration_date": "2020-01-24T9:32:35+0000",
+            "registration_date": "2020-01-24T7:16:45+0000",
             "spc_id": "0910f7c7815b98f5",
             "spc_extension": "docx",
             "spc_modified_date": "2026-02-27T9:32:53+0000"
@@ -22534,7 +22534,7 @@
             "registration_number": "96/013/25-C",
             "holder_id": "34",
             "holder_name": "Fatro, S.p.A.",
-            "registration_date": "2025-05-27T5:32:08+0000",
+            "registration_date": "2025-05-27T6:43:43+0000",
             "spc_id": "0910f7c781c93c4c",
             "spc_extension": "docx",
             "spc_modified_date": "2025-07-01T8:24:30+0000"
@@ -22545,7 +22545,7 @@
             "registration_number": "96/014/25-C",
             "holder_id": "34",
             "holder_name": "Fatro, S.p.A.",
-            "registration_date": "2025-05-27T9:45:12+0000",
+            "registration_date": "2025-05-27T6:46:57+0000",
             "spc_id": "0910f7c781c93c4d",
             "spc_extension": "docx",
             "spc_modified_date": "2025-07-01T8:31:05+0000"
@@ -22556,7 +22556,7 @@
             "registration_number": "96/015/25-C",
             "holder_id": "34",
             "holder_name": "Fatro, S.p.A.",
-            "registration_date": "2025-05-27T11:1:21+0000",
+            "registration_date": "2025-05-27T6:45:52+0000",
             "spc_id": "0910f7c781c93c4e",
             "spc_extension": "docx",
             "spc_modified_date": "2025-07-01T8:54:45+0000"
@@ -24983,5 +24983,5 @@
         }
     ],
     "schema_version": 1,
-    "snapshot_id": "3e7b737474556b5002d7c5180474baa865e931d8f24463a4ff168b54e52a8ff9"
+    "snapshot_id": "e8c35424aae33c5d6dddaec6d33d61c9c71a39d3d2622cd61f2b3a1ab1201df7"
 }
